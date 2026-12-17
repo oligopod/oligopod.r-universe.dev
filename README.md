@@ -1,2 +1,44 @@
-# oligopod.r-universe.dev
-An ecosystem for modeling imperfect competition in R
+# oligopod
+
+*One market. Many models.*
+
+oligopod is an ecosystem for modeling imperfect competition in R. It brings together six packages for industrial organization. Choose a model, calibrate it to market data and compare the outcomes of alternative policies or changes in ownership.
+
+| Package | Use it to |
+| --- | --- |
+| antitrust | Calibrate demand and simulate horizontal mergers under alternative models of competition. |
+| coordination | Explore price leadership and coordinated effects. |
+| vertical | Analyze vertical and hybrid mergers. |
+| trade | Simulate tariffs and quotas. |
+| competitiontoolbox | Run simulations through a graphical interface. |
+| antitrustBayes | Estimate posterior distributions of merger effects and compare models of conduct. |
+
+## Installation
+
+Check the [package dashboard](https://oligopod.r-universe.dev/packages) for available builds. The following commands set repositories for the current R session and install the graphical interface with its required modeling packages.
+
+```r
+options(repos = c(
+  oligopod = "https://oligopod.r-universe.dev",
+  CRAN = "https://cloud.r-project.org"
+))
+install.packages("competitiontoolbox")
+```
+
+For the core modeling package alone, use `install.packages("antitrust")`.
+
+### Bayesian extension
+
+Install the extension separately. Include the Stan repository for CmdStanR.
+
+```r
+install.packages("antitrustBayes", repos = c(
+  getOption("repos"), Stan = "https://stan-dev.r-universe.dev"
+))
+```
+
+Running Stan models also requires [CmdStan and a compatible C++ toolchain](https://mc-stan.org/cmdstanr/articles/cmdstanr.html).
+
+## About this registry
+
+The entries in [packages.json](packages.json) follow the default branches of the six upstream repositories. Builds can change between CRAN releases. Record exact versions and source commits for replication. Report package issues in the corresponding upstream repository.
