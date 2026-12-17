@@ -1,0 +1,26 @@
+[
+  {
+    "package": "antitrust",
+    "url": "https://github.com/luciu5/antitrust"
+  },
+  {
+    "package": "coordination",
+    "url": "https://github.com/luciu5/coordination"
+  },
+  {
+    "package": "vertical",
+    "url": "https://github.com/luciu5/vertical"
+  },
+  {
+    "package": "trade",
+    "url": "https://github.com/luciu5/trade"
+  },
+  {
+    "package": "competitiontoolbox",
+    "url": "https://github.com/luciu5/competitiontoolbox"
+  },
+  {
+    "package": "antitrustBayes",
+    "url": "https://github.com/luciu5/antitrustBayes"
+  }
+]
