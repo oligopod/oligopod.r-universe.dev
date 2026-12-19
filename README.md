@@ -2,7 +2,7 @@
 
 *One market. Many models.*
 
-oligopod is an ecosystem for modeling imperfect competition in R. It brings together six packages for industrial organization. Choose a model, calibrate it to market data and compare the outcomes of alternative policies or changes in ownership.
+oligopod is an ecosystem for modeling imperfect competition in R. It brings together seven packages for industrial organization. Choose a model, calibrate it to market data and compare the outcomes of alternative policies or changes in ownership.
 
 | Package | Use it to |
 | --- | --- |
@@ -10,6 +10,7 @@ oligopod is an ecosystem for modeling imperfect competition in R. It brings toge
 | coordination | Explore price leadership and coordinated effects. |
 | vertical | Analyze vertical and hybrid mergers. |
 | trade | Simulate tariffs and quotas. |
+| financial | Analyze how mergers affect default risk, bank rates and liquidity pooling. |
 | competitiontoolbox | Run simulations through a graphical interface. |
 | antitrustBayes | Estimate posterior distributions of merger effects and compare models of conduct. |
 
@@ -27,6 +28,8 @@ install.packages("competitiontoolbox")
 
 For the core modeling package alone, use `install.packages("antitrust")`.
 
+For debt and bank merger models, use `install.packages("financial")`. The examples use supplied data and require no Stan installation.
+
 ### Bayesian extension
 
 Install the extension separately. Include the Stan repository for CmdStanR.
@@ -41,4 +44,4 @@ Running Stan models also requires [CmdStan and a compatible C++ toolchain](https
 
 ## About this registry
 
-The entries in [packages.json](packages.json) follow the default branches of the six upstream repositories. Builds can change between CRAN releases. Record exact versions and source commits for replication. Report package issues in the corresponding upstream repository.
+The entries in [packages.json](packages.json) follow the default branches of the seven upstream repositories. Builds can change between CRAN releases. Record exact versions and source commits for replication. Report package issues in the corresponding upstream repository.
