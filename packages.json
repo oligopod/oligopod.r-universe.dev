@@ -1,11 +1,11 @@
 [
   {
     "package": "antitrust",
-    "url": "https://github.com/luciu5/antitrust"
+    "url": "https://github.com/oligopod/antitrust"
   },
   {
     "package": "coordination",
-    "url": "https://github.com/luciu5/coordination"
+    "url": "https://github.com/oligopod/coordination"
   },
   {
     "package": "vertical",
@@ -13,18 +13,18 @@
   },
   {
     "package": "trade",
-    "url": "https://github.com/luciu5/trade"
+    "url": "https://github.com/oligopod/trade"
   },
   {
     "package": "financial",
-    "url": "https://github.com/luciu5/financial"
+    "url": "https://github.com/oligopod/financial"
   },
   {
     "package": "competitiontoolbox",
-    "url": "https://github.com/luciu5/competitiontoolbox"
+    "url": "https://github.com/oligopod/competitiontoolbox"
   },
   {
     "package": "antitrustBayes",
-    "url": "https://github.com/luciu5/antitrustBayes"
+    "url": "https://github.com/oligopod/antitrustBayes"
   }
 ]
