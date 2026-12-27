@@ -1,4 +1,6 @@
-# oligopod
+# Oligopod
+
+[Oligopod home](https://oligopod.github.io/ioverse/) · [Merger case studies](https://oligopod.github.io/ioverse/case-studies.html) · [Economic proofs](https://oligopod.github.io/ioverse/lean/)
 
 *One market. Many models.*
 
